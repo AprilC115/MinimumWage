@@ -100,8 +100,7 @@ public class OrderManager : MonoBehaviour
         }
 
         // Check whether the correct items were placed
-        bool correctOrder =
-            side.itemName == requiredSide.itemName &&
+        bool correctOrder = side.itemName == requiredSide.itemName &&
             main.itemName == requiredMain.itemName &&
             drink.itemName == requiredDrink.itemName;
 
@@ -134,11 +133,9 @@ public class OrderManager : MonoBehaviour
     {
         var interactable = socket.GetOldestInteractableSelected();
 
-        if (interactable == null)
-            return null;
+        if (interactable == null)return null;
 
-        return interactable.transform
-            .GetComponentInParent<OrderItem>();
+        return interactable.transform.GetComponentInParent<OrderItem>();
     }
 
     private void UpdateScore()

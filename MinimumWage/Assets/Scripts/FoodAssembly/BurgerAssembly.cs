@@ -26,8 +26,7 @@ public class BurgerAssemblyManager : MonoBehaviour
     {
         bottom = spawnedBun.GetComponent<BurgerIngrediant>();
 
-        XRSocketInteractor socket =
-            spawnedBun.GetComponent<XRSocketInteractor>();
+        XRSocketInteractor socket = spawnedBun.GetComponent<XRSocketInteractor>();
 
         if (bottom == null || socket == null)
         {
@@ -52,8 +51,7 @@ public class BurgerAssemblyManager : MonoBehaviour
     {
         Debug.Log("Patty entered bottom bun socket!");
 
-        patty = args.interactableObject.transform
-            .GetComponentInParent<BurgerIngrediant>();
+        patty = args.interactableObject.transform.GetComponentInParent<BurgerIngrediant>();
 
         if (patty == null)
         {
@@ -86,8 +84,7 @@ public class BurgerAssemblyManager : MonoBehaviour
             return;
 
         // Get top bun
-        top = topSocket.GetOldestInteractableSelected()
-            .transform.GetComponentInParent<BurgerIngrediant>();
+        top = topSocket.GetOldestInteractableSelected().transform.GetComponentInParent<BurgerIngrediant>();
 
         if (top == null)
             return;
