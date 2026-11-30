@@ -4,7 +4,7 @@
 My idea for this project was to create a food truck simulator, where the player works as the sole worker in a food truck and must cook orders and receives payment for doing so. I chose this as I thought it suited the theme of simulators and I had a lot of ideas on how I can demonstrate what I have learned throughout this semester.  
 Initially I wanted to create a game that put pressure on the player to complete orders quickly in order to get a higher score and avoid losing tips, however as I spent more time on the game I decided to focus on the create of the food and delivering orders to increase their score, due to time constraints.
 For the gameplay loop, the player loads in, they see UI on front of the truck that gives an order of 1 main, 1 side and 1 drink and they must place these orders on the tray in front of them and hit the bell to submit the order. The truck has boxes that store all ingredients with labels so the player must cook, fry and assemble the order to increase their score displayed above the cash register.
-![](VRimages/cookingwow)
+![](VRImages/cookingwow)
  
 
 **Scene Setup:**
